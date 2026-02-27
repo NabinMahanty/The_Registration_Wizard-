@@ -3,7 +3,7 @@ import React from 'react';
 const ReviewStep = ({ formData }) => {
   return (
     <div className="form-step">
-      <h2 style={{ marginBottom: '24px', color: 'var(--text-dark)' }}>Review Your Information</h2>
+      <h2 style={{ marginBottom: '24px' }}>Review Your Information</h2>
       <p style={{ color: 'var(--text-medium)', marginBottom: '24px' }}>
         Please review all the details before submitting your registration.
       </p>

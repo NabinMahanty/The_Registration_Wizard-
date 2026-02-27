@@ -3,7 +3,7 @@ import React from 'react';
 const PersonalInfoStep = ({ register, errors }) => {
   return (
     <div className="form-step">
-      <h2 style={{ marginBottom: '24px', color: 'var(--text-dark)' }}>Personal Information</h2>
+      <h2 style={{ marginBottom: '24px' }}>Personal Information</h2>
       
       <div className="form-group">
         <label htmlFor="firstName">First Name *</label>

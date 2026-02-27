@@ -6,7 +6,7 @@ const AccountDetailsStep = ({ register, errors }) => {
 
   return (
     <div className="form-step">
-      <h2 style={{ marginBottom: '24px', color: 'var(--text-dark)' }}>Account Details</h2>
+      <h2 style={{ marginBottom: '24px' }}>Account Details</h2>
 
       <div className="form-group">
         <label htmlFor="email">Email Address *</label>
